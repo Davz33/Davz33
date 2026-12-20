@@ -10,7 +10,7 @@ Open to Forward Deployed, applied AI, and customer-facing engineering roles.
 
 ## Experience
 
-- **Forward Deployed Engineer — Studio Jadu** (Oct 2025–Present, Zurich) — multi-turn dialogue and structured tool-calling in production; DeepEval quality gates; evals for dialogue, audio, and video pipelines
+- **FD AI Engineer — Studio Jadu** (Oct 2025–Present, Zurich) — multi-turn dialogue and structured tool-calling in production; DeepEval quality gates; evals for dialogue, audio, and video pipelines
 - **Senior SW and Data Engineering Consultant — Mirai Solutions** (May 2023–Mar 2025, Zurich) — Zurich Insurance Azure delivery at 99.5% uptime and 2M+ daily transactions; CI/CD, monitoring, and rollbacks; later pandas/Polars evals and SLA reporting
 - **Lead Data Engineer — Rejuvenate BioMed** (Nov 2021–Jan 2023) — production NLP/OCR, train/eval sets, and drift monitoring
 - **Blockchain Data Analytics Engineer — rarespot.io** (Aug 2020–May 2023) — Python/Django and React under live traffic; PostgreSQL/Redshift; observability
