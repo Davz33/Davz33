@@ -4,7 +4,7 @@
 
 ETH Zürich M.Sc. and engineer in Zurich. I sit with customers, turn messy workflows into working systems, and take LLM and agent applications into production.
 
-Currently **Forward Deployed Engineer at [Studio Jadu](https://www.studiojadu.com/)**. Before that I delivered Azure production platforms with Zurich Insurance at Mirai Solutions, then built evaluation infrastructure for large query systems.
+Currently **FD AI Engineer at [Studio Jadu](https://www.studiojadu.com/)**. Before that I delivered Azure production platforms with Zurich Insurance at Mirai Solutions, then built evaluation infrastructure for large query systems.
 
 Open to Forward Deployed, applied AI, and customer-facing engineering roles.
 
